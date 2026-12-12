@@ -112,7 +112,7 @@ SELECT * FROM Bank_Transaction ORDER BY TransactionDate DESC;
 
 ## 8. ER diagram
 
-The [BankEase Chen ER diagram](./BankEase_ER_Diagram.svg) documents the existing schema and the requested cardinalities:
+The BankEase_ER_Diagram.png documents the existing schema and the requested cardinalities:
 
 - Customer–Account (`Has`): M:N through `Account_Holder`.
 - Account–Branch (`Maintains`): N:1.
